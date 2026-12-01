@@ -1,0 +1,12 @@
+{
+ "captured_at_utc": "2026-12-01T08:44:24.732473+00:00",
+ "ok": [
+  "ngx.json",
+  "zse.json",
+  "bse_domestic.json",
+  "bse_foreign.json",
+  "use.json",
+  "mse.html"
+ ],
+ "failed": []
+}
